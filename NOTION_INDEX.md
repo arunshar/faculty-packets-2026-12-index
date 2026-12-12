@@ -7,6 +7,7 @@ Drive folder: [Faculty packets 2026-12-11](https://drive.google.com/drive/folder
 
 Every cover letter carries the approved degree line, and every mention of Pi-DPM and GPS spoofing uses the approved scope sentence word for word.
 In some packets that sentence leaves "GPS" unexpanded. WashU, Purdue and Ohio State add a short sentence that spells it out.
+Every References Doc lists each referee's office address and phone, checked on official university pages on 11 December 2026. Prof. Kumar's room is 5-225C Keller Hall on the department's pages, and his own site says 4-250B, so confirm it with him.
 
 ## 1. Washington University in St. Louis, +AI cluster: AI for Modeling the Physical World and Living Systems (Arts and Sciences)
 
@@ -20,7 +21,7 @@ In some packets that sentence leaves "GPS" unexpanded. WashU, Purdue and Ohio St
 - [Research Statement](https://docs.google.com/document/d/1Uzxp3k01FGiAyFZa-pmOcLwAx5dEozMrdu7Mvcj8KAA/edit)
 - [Teaching Statement](https://docs.google.com/document/d/1wCzAvBbCpphQngbM6QD5xLQ1VmPO_TwW87_RnX6HlWI/edit)
 - [Statement on Contributions to Mentoring, Research Culture and Community Outreach](https://docs.google.com/document/d/1pTZCAz7X77PnlzzdNSkyTJEKcOqGss_40u5Pd1wVMh0/edit)
-- [References](https://docs.google.com/document/d/1CwcBWA6WtZ0MzmI674Q2JUDNrdeWBa3y8r_jg32Kk4o/edit)
+- [References](https://docs.google.com/document/d/17fyKCHyfROS7QeVdTgrx1kQkn60qC7P7bNg4TojOz3k/edit)
 
 **Notes:**
 
@@ -37,11 +38,11 @@ In some packets that sentence leaves "GPS" unexpanded. WashU, Purdue and Ohio St
 - [Cover Letter](https://docs.google.com/document/d/1UgLsFVQ7BR_TGK2DXoFYq_2Y1kgv5inv4IsEAsSdHZ8/edit)
 - [Research Statement](https://docs.google.com/document/d/1ecLA9R-mcCT4p9kep8JY-UlQdMj8UZgcEC2DQ4qJUvg/edit)
 - [Teaching Statement](https://docs.google.com/document/d/1prr_FLEkg-0UN6YzQbewxzSZ9opNOx_LcKUrxFzLFt4/edit)
-- [References](https://docs.google.com/document/d/1jt9oFuvCp5EgXxRktT-mWXTYTxtyJgdDnZwooXQCEPo/edit)
+- [References](https://docs.google.com/document/d/1YM_lOu_BO9U4vg7Bvt0NnL3S-rLofbTbgN2H5QSersI/edit)
 
 **Notes:**
 
-- The posting asks for the postal address and phone number of each referee. Add them to the References Doc.
+- The posting asks for each referee's postal address and phone number. The References Doc now has both, verified on official university pages on 11 December 2026.
 - The search targets associate rank, and the letter applies at assistant rank.
 
 ## 3. University of Florida, CISE, Assistant/Associate/Full Professor, Main campus Gainesville (job 542098), pool: Scientific AI and scalable computing for energy and national security
@@ -54,12 +55,12 @@ In some packets that sentence leaves "GPS" unexpanded. WashU, Purdue and Ohio St
 - [Cover Letter](https://docs.google.com/document/d/1waP8zqaUiTJUVBQbaZBJ4Nkhjyy1uQMvyj1mL0JvNCA/edit)
 - [Research Statement](https://docs.google.com/document/d/1tbe4tmLmz3hulUwWAOFDR1hxwPb0NN5dymk7YuNdz7A/edit)
 - [Teaching Statement](https://docs.google.com/document/d/1hhERMxYHHb0LZImZY6LVHSp8rQrKCaPPsoAvEJWTWK4/edit)
-- [References](https://docs.google.com/document/d/1p19VKi2DYRx6bmsgomeEfQ4r7eHYCnmDiw8mwy3Wu08/edit)
+- [References](https://docs.google.com/document/d/1Umzv8jl7iUB4t84fQbrKNqAmcfyfL3_dDrt6BjLYaZw/edit)
 
 **Notes:**
 
 - The title lists Assistant, but the posting body says Associate or Full and a senior research leader. The letter applies at assistant rank and says so once.
-- The References Doc has an open [CONFIRM] tag for referee addresses and phone numbers.
+- The References Doc now lists each referee's office address and phone, as the posting asks.
 
 ## 4. University of Hawai'i at Manoa, ICS, Assistant Professor in AI Computing (0085094)
 
@@ -71,7 +72,7 @@ In some packets that sentence leaves "GPS" unexpanded. WashU, Purdue and Ohio St
 - [Cover Letter](https://docs.google.com/document/d/1htjKXHXMB69kLnxAZpngW4zv8cGJnALEuV3CXmNE134/edit)
 - [Research Statement](https://docs.google.com/document/d/1qjJX2jHG43mSVN9p0-tLvoEFeB9HT0_HYxv6Gl2QKsk/edit)
 - [Teaching and Mentoring Statement](https://docs.google.com/document/d/1Qxt4fGScnk-ib-eAINtGWLuqa8oY8y5lTeRRhxB9sAc/edit)
-- [References](https://docs.google.com/document/d/17CysJq3ajtNgFZh6GLjrsIXOTTxW5u-SvdYwF9b09bA/edit)
+- [References](https://docs.google.com/document/d/16KHY-ZcWqjMPMdy8HfGWuYp8lFpNfhI7AMOaow7OH-U/edit)
 
 **Notes:**
 
@@ -88,7 +89,7 @@ In some packets that sentence leaves "GPS" unexpanded. WashU, Purdue and Ohio St
 - [Cover Letter](https://docs.google.com/document/d/11-g5OGbc1DCb1DVmz6u5cYI2i0yWiNQ9Uo-A-ZS5gm8/edit)
 - [Research Statement](https://docs.google.com/document/d/13Sv4CDkbLv55ql-dLf2xac1Hsx62f6HeyEeVk90lQ6U/edit)
 - [Teaching Statement](https://docs.google.com/document/d/1LKtct3w9RsSqDUWhPdR9PWwpKRs9Txkh_t3ts_q29u4/edit)
-- [References](https://docs.google.com/document/d/1CrF_n252w_PCREHC1RRxmkOfO1KAHZ5D2VMMHCXsmpI/edit)
+- [References](https://docs.google.com/document/d/1TjfzMB5X_cNV6p9q87lukDymFUFmizgxTGI2Z6FyCJg/edit)
 
 **Notes:**
 
@@ -105,7 +106,7 @@ In some packets that sentence leaves "GPS" unexpanded. WashU, Purdue and Ohio St
 - [Cover Letter](https://docs.google.com/document/d/180DfYGCR5wVPZ9An-pm1xo29jc9nF3EmIk23Jr2Q_Ao/edit)
 - [Research Statement](https://docs.google.com/document/d/1kBQZxIV6ydCTFxGVXkYijvKNJmhkLrOmyHDaGMzIcjE/edit)
 - [Teaching Statement](https://docs.google.com/document/d/1E42ZAFBK7bVlk6Hs5S1zJ5NU7RAWMeLS3p5ltJMXgmA/edit)
-- [References](https://docs.google.com/document/d/1TlJ9FLYDj53sgkbbR_-FPfoCdPDnPl4I3ZLeG1uR2ds/edit)
+- [References](https://docs.google.com/document/d/1M-53-k-G8u240y9VqoSFLuKBkogG_8jIGk2j-nK1nik/edit)
 
 **Notes:**
 
@@ -123,7 +124,7 @@ In some packets that sentence leaves "GPS" unexpanded. WashU, Purdue and Ohio St
 - [Cover Letter](https://docs.google.com/document/d/1WiYd9ZmB2mIuW9GVcOJJHR0aYXAposmy3nhR9xpTDXA/edit)
 - [Research Statement](https://docs.google.com/document/d/1Pq8uLGSvPJU9kVK20b5AyEWv_3l06bsri2vsoFIi55Y/edit)
 - [Teaching Statement](https://docs.google.com/document/d/1AK2BLU2O2o_-5zcQ9i2FP_tZBBP44WhqEdQhbygA35Y/edit)
-- [References](https://docs.google.com/document/d/1TIdBTWqa1pnPWJAaS__sncReYplsNnZd_l7bmjyxmbA/edit)
+- [References](https://docs.google.com/document/d/1vdWPiREIF7NOAxSOUnOmeQEpNhcngejroq9wv96O4o4/edit)
 
 **Notes:**
 
@@ -141,8 +142,8 @@ In some packets that sentence leaves "GPS" unexpanded. WashU, Purdue and Ohio St
 - [Research Statement](https://docs.google.com/document/d/1wzgNvWzRi53E5l_1PoGpI4n0-6CbNO1pKCEx_gM17ZU/edit)
 - [Teaching Statement](https://docs.google.com/document/d/10wF3MEeA-f12qKO8T2wKby3GWeG7LHawQpuPdX1AkBU/edit)
 - [POEC Statement](https://docs.google.com/document/d/1iV8oVNu13kHPVhxLqz_VOvrDlKcxs_ESxfTR7DFj-uo/edit)
-- [Other Document](https://docs.google.com/document/d/1poyfrt44nuAm249iSAB7x_fT46QZRFyl2XbJb5fHkf8/edit)
-- [References](https://docs.google.com/document/d/15l-bjuoW0pTIpVNA5wtkAiPBdj-KLVIvTFNfbqQOWHI/edit)
+- [Other Document](https://docs.google.com/document/d/1G7yTlbAqO5dTDrtlIiiAJfR1_hiFO1AHm5zhSSLiCpY/edit)
+- [References](https://docs.google.com/document/d/1il3zgTWZJQJP5LbMnEi9Nj_YlIqL0qDHeRb1NdVfPU8/edit)
 
 **Notes:**
 
@@ -158,7 +159,7 @@ In some packets that sentence leaves "GPS" unexpanded. WashU, Purdue and Ohio St
 - [Cover Letter](https://docs.google.com/document/d/1NCYbU9s87ME1q1XmAof8Eqrlir8FrUMusItKRSnd9DA/edit)
 - [Research Statement](https://docs.google.com/document/d/1IrfXLcln9-t853l1xHXuuJ4sowsuKEYa0861g9gNy5E/edit)
 - [Teaching Statement](https://docs.google.com/document/d/1aEVX5dJKeQ0oKC89rnHA8EUoxokVvwZ7Y1s1TsKMLlc/edit)
-- [References](https://docs.google.com/document/d/1RjQIPAnHW3uNvqHVvbhn6WhcOzdWkQVx4RpTcfMwvqY/edit)
+- [References](https://docs.google.com/document/d/12xhCSq5AEaVJD_hmc4PzWnI14cbGjLqYnMJpbRHBhBg/edit)
 
 **Notes:**
 
@@ -175,7 +176,7 @@ In some packets that sentence leaves "GPS" unexpanded. WashU, Purdue and Ohio St
 - [Research Statement](https://docs.google.com/document/d/1vlaUmZELZOVN34nU1UWurlExQzJKQ4X5YA649jek8RI/edit)
 - [Teaching Statement](https://docs.google.com/document/d/1ZlE9QX6QPV07YfIr_BN_tUHDgfeIAknQX4KoGN71610/edit)
 - [Mentoring Statement](https://docs.google.com/document/d/1A_yaOlkJlecXsN99hvQXCHKqmWXB0fjyWL13ktHQtqY/edit)
-- [References](https://docs.google.com/document/d/11EaecA_aRsGJUV9kj8Jw6EVuBu5S2wuc4-pqNuGXCoU/edit)
+- [References](https://docs.google.com/document/d/1amqhKcmqX1DWn9QgVadJ-t18q0HqPEnkIHc49GSvJzQ/edit)
 
 **Notes:**
 
