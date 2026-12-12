@@ -1,19 +1,19 @@
 # Faculty packets, 11 December 2026
 
-Ten packets for the twelve links. Each Google Doc is private, in Garamond 11 pt with no paragraph spacing.
+Eleven packets for thirteen links (twelve links on 11 December 2026, then USC). Each Google Doc is private, in Garamond 11 pt with no paragraph spacing.
 Attach your general CV to every application. No packet includes a CV.
 
 Drive folder: [Faculty packets 2026-12-11](https://drive.google.com/drive/folders/14vQ3EqQ6GDxcCH2xZSjq0Yc_pl2JlvRd)
 
 Every cover letter carries the approved degree line, and every mention of Pi-DPM and GPS spoofing uses the approved scope sentence word for word.
-In some packets that sentence leaves "GPS" unexpanded. WashU, Purdue and Ohio State add a short sentence that spells it out.
+In some packets that sentence leaves "GPS" unexpanded. WashU, Purdue, Ohio State and USC spell it out in a short sentence of their own.
 Every References Doc lists each referee's office address and phone, checked on official university pages on 11 December 2026.
 
 ## 1. Washington University in St. Louis, +AI cluster: AI for Modeling the Physical World and Living Systems (Arts and Sciences)
 
 **Posting:** [https://ai.washu.edu/about/ai-faculty-cluster-hires/](https://ai.washu.edu/about/ai-faculty-cluster-hires/)  
 **Posting:** [https://apply.interfolio.com/191452](https://apply.interfolio.com/191452)  
-**Status:** Open, rolling. Fullest consideration was 1 October 2026.  
+**Status:** Open, rolling. Fullest consideration was 1 October 2026.
 
 **Google Docs:**
 
@@ -31,7 +31,7 @@ Every References Doc lists each referee's office address and phone, checked on o
 ## 2. University of Florida, CISE, Assistant/Associate/Full Professor, Jacksonville campus (job 541944)
 
 **Posting:** [https://explore.jobs.ufl.edu/jobs/assistant-associate-full-professor-computer-information-science-engineering-jacksonville-campus-jacksonville-campus-florida-united-states](https://explore.jobs.ufl.edu/jobs/assistant-associate-full-professor-computer-information-science-engineering-jacksonville-campus-jacksonville-campus-florida-united-states)  
-**Status:** Open. Apply by 1 January 2027 for full consideration.  
+**Status:** Open. Apply by 1 January 2027 for full consideration.
 
 **Google Docs:**
 
@@ -48,7 +48,7 @@ Every References Doc lists each referee's office address and phone, checked on o
 ## 3. University of Florida, CISE, Assistant/Associate/Full Professor, Main campus Gainesville (job 542098), pool: Scientific AI and scalable computing for energy and national security
 
 **Posting:** [https://explore.jobs.ufl.edu/jobs/assistant-associate-full-professor-computer-information-science-engineering-main-campus-gainesville-fl-florida-united-states](https://explore.jobs.ufl.edu/jobs/assistant-associate-full-professor-computer-information-science-engineering-main-campus-gainesville-fl-florida-united-states)  
-**Status:** Open, review ongoing, no end date shown.  
+**Status:** Open, review ongoing, no end date shown.
 
 **Google Docs:**
 
@@ -65,7 +65,7 @@ Every References Doc lists each referee's office address and phone, checked on o
 ## 4. University of Hawai'i at Manoa, ICS, Assistant Professor in AI Computing (0085094)
 
 **Posting:** [https://www.schooljobs.com/careers/hawaiiedu/jobs/5531226-0/assistant-professor-in-ai-computing](https://www.schooljobs.com/careers/hawaiiedu/jobs/5531226-0/assistant-professor-in-ai-computing)  
-**Status:** Open, continuous. Review began 1 December 2026.  
+**Status:** Open, continuous. Review began 1 December 2026.
 
 **Google Docs:**
 
@@ -82,7 +82,7 @@ Every References Doc lists each referee's office address and phone, checked on o
 
 **Posting:** [https://careers.purdue.edu/job/AssistantAssociate-Professor-of-Computer-Science/44401-en_US/](https://careers.purdue.edu/job/AssistantAssociate-Professor-of-Computer-Science/44401-en_US/)  
 **Posting:** [https://www.cs.purdue.edu/hiring/tenure-track.html](https://www.cs.purdue.edu/hiring/tenure-track.html)  
-**Status:** Open. Considered from 23 November 2026 until filled.  
+**Status:** Open. Considered from 23 November 2026 until filled.
 
 **Google Docs:**
 
@@ -99,7 +99,7 @@ Every References Doc lists each referee's office address and phone, checked on o
 
 **Posting:** [https://www.cs.fsu.edu/tt-assistantprofessor/](https://www.cs.fsu.edu/tt-assistantprofessor/)  
 **Posting:** [https://www.cs.fsu.edu/recruit/](https://www.cs.fsu.edu/recruit/)  
-**Status:** Open. Screening begins 15 December 2026.  
+**Status:** Open. Screening begins 15 December 2026.
 
 **Google Docs:**
 
@@ -117,7 +117,7 @@ Every References Doc lists each referee's office address and phone, checked on o
 
 **Posting:** [https://www.cs.fsu.edu/or-recruit/](https://www.cs.fsu.edu/or-recruit/)  
 **Posting:** [https://www.cs.fsu.edu/recruit/](https://www.cs.fsu.edu/recruit/)  
-**Status:** Open. Screening begins 15 December 2026.  
+**Status:** Open. Screening begins 15 December 2026.
 
 **Google Docs:**
 
@@ -134,7 +134,7 @@ Every References Doc lists each referee's office address and phone, checked on o
 
 **Posting:** [https://dossier.interfolio.com/facultysearch/applications/6979894](https://dossier.interfolio.com/facultysearch/applications/6979894)  
 **Posting:** [https://apply.interfolio.com/193525](https://apply.interfolio.com/193525)  
-**Status:** Open, rolling. Full consideration was 1 December 2026, and review began 7 December.  
+**Status:** Open, rolling. Full consideration was 1 December 2026, and review began 7 December.
 
 **Google Docs:**
 
@@ -152,7 +152,7 @@ Every References Doc lists each referee's office address and phone, checked on o
 ## 9. Washington State University, School of EECS, Multiple Tenure-Track Faculty Positions in Artificial Intelligence (R-15807), Pullman
 
 **Posting:** [https://wsu.wd5.myworkdayjobs.com/en-US/WSU_Jobs/job/Multiple-Tenure-Track-Faculty-Positions-in-Artificial-Intelligence_R-15807](https://wsu.wd5.myworkdayjobs.com/en-US/WSU_Jobs/job/Multiple-Tenure-Track-Faculty-Positions-in-Artificial-Intelligence_R-15807)  
-**Status:** Open. Closes 3 January 2027.  
+**Status:** Open. Closes 3 January 2027.
 
 **Google Docs:**
 
@@ -168,7 +168,7 @@ Every References Doc lists each referee's office address and phone, checked on o
 ## 10. The Ohio State University, CSE, Assistant Professor in Responsible AI and Cybersecurity (R159411)
 
 **Posting:** [https://apply.interfolio.com/193969](https://apply.interfolio.com/193969)  
-**Status:** CLOSED on 30 November 2026. Built for the record.  
+**Status:** CLOSED on 30 November 2026. Built for the record.
 
 **Google Docs:**
 
@@ -181,3 +181,20 @@ Every References Doc lists each referee's office address and phone, checked on o
 **Notes:**
 
 - The live posting also required a mentoring statement, so this packet has one.
+
+## 11. University of Southern California, Sol Price School of Public Policy, Assistant Professor of Transportation Planning (REQ20182024)
+
+**Posting:** [https://usccareers.usc.edu/job/los-angeles/assistant-professor-of-transportation-planning/1209/102254578592](https://usccareers.usc.edu/job/los-angeles/assistant-professor-of-transportation-planning/1209/102254578592)  
+**Posting:** [https://facultypositions.usc.edu/FAS/application/position?postingId=REQ20182024](https://facultypositions.usc.edu/FAS/application/position?postingId=REQ20182024)  
+**Status:** Posting live with no closing date, and review began 1 December 2026. The USC application portal header shows a 1 December 2026 submission deadline, so check that the portal still accepts applications.
+
+**Google Docs:**
+
+- [Cover Letter](https://docs.google.com/document/d/1CvWFT9bq_Ahy3TKGNJWs6jeEYe4w29yZ3sA4e5PPk64/edit)
+- [Research and Teaching Statement](https://docs.google.com/document/d/1pFJxaO641t8plKbZA0tqkRpNFSPflfwrs--OdHOAS08/edit)
+- [References](https://docs.google.com/document/d/1FFpLKBHxaFn_VDSvsUG0T50WqSfMuHpOquKy7Xwi82A/edit)
+
+**Notes:**
+
+- USC asks for a letter of interest, a CV and one combined research and teaching statement, plus three letters of reference that you arrange.
+- The posting requires a Ph.D. in urban planning or a related field. The letter makes the case for spatial data science as a related field.
